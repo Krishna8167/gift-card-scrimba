@@ -1,0 +1,122 @@
+/*
+Challenge:
+First, wrap the HTML elements in a <div> with an 
+id called "header".
+
+Then, select the "header" and use flexbox to achieve
+the layout you've been provided in the design slide.
+*/
+
+body {
+    text-align: center;
+    /* background-color: #403d39; */
+    background: linear-gradient(#403d39, #a2d2ff);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1, h2,h3, h4, p {
+  font-family: "Happy Monkey", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  text-shadow: 0px 0px 1px black ;
+}
+
+#image-user {
+    width: 150px;
+    border: 6px solid #555d50;
+    border-radius: 50%;
+}
+
+#bday-date {
+    margin: 0px;
+    background: #555d50;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+#bday-age {
+    background: #555d50;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 10px 0 10px 0;
+}
+
+#header {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+
+.gift-title {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.gift-hint {
+    text-align: center;
+    margin-top: 0px;
+}
+
+.gift-img {
+    margin: 0 auto;
+    width: 700px;
+    height: 400px;
+    border: 6px solid white;
+    border-radius: 10px;
+
+    /*background: linear-gradient(lightskyblue , white);*/
+    background-image: url("images/gift-aspect-ratio-fixed.jpg");
+    background-size: 100% 100%; /* width & height */
+    background-repeat: no-repeat;
+    background-position: center;
+    /* 
+    background-size: contain;   entire image visible
+    background-repeat: no-repeat; prevents duplications
+    background-position: center; keeps the image centered.
+    */
+}
+
+#gift-img-happy:hover {
+    background-image: url("images/Happy\ Skeleton\ GIF.gif");
+}
+
+#gift-img-hot:hover {
+    background-image: url("images/Inglorious\ Bastards\ Hans\ GIF.gif");
+}
+
+#gift-img-badass:hover {
+    background-image: url("images/bored\ twitter\ GIF.gif");
+}
+
+#gift-img-genius:hover {
+    background-image: url("images/Dragon\ Ball\ Brain\ GIF.gif");
+}
+
+#gift-img-cheers {
+    height: 200px;
+}
+
+#gift-img-cheers:hover {
+    background-image: url(images/Happy\ Pokemon\ GIF.gif);
+}
+
+
+.gift-section {
+    margin-top: 50px;
+}
+
+#footer {
+    font-style: italic;
+    width: 350px;
+    margin: 40px auto 20px;
+
+}
+
+a {
+    color: white;
+}
